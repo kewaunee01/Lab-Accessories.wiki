@@ -1,0 +1,17 @@
+Biological Safety Cabinet is indispensable safety equipment for an ideal laboratory infrastructure. The [microbiology safety cabinet](https://www.kewaunee.in/other-equipment-accessories.php) is a ventilated enclosure offering protection to the user. It protects laboratory users from the product and the environment from aerosols stemming from the handling of potentially dangerous micro-organisms and chemicals. 
+
+If you are planning to buy [scientific lab equipment](https://www.kewaunee.in/other-equipment-accessories.php), Kewaunee is your reliable partner. Kewaunee offers a plethora of lab accessories and lab supplies to complete your lab project. Kewaunee has a diverse list of products, including lab work surfaces, sinks, fixtures & fittings, emergency showers and eyewash, carts, pegboards, and more. All the lab accessories and lab supplies are of the finest quality and engineered for safety and durability at Kewaunee. 
+
+While buying microbiology laboratory equipment it is essential to keep in view three crucial states of protection such as to take care of personal protection from harmful agents within the cabinet, it is indispensable to protect the products to avoid contamination of the samples, and further protection measures taken for the environment. Environmental Protection from contaminants contained within the cabinet is to avert any harmful contaminants from spreading in the environment. Thus, Kewaunee provides the best biological safety cabinets in the market, which are classified into three categories based on their containment capabilities when working with biological agents. 
+
+Among the [lab accessories](https://www.kewaunee.in/other-equipment-accessories.php), Class II biological safety cabinets are important, as they provide personal and environmental protection when working with low to moderate-risk biological agents. Class III cabinets are highly laboratory cabinets that are designed for working with the Biosafety of highly infectious agents and provide the highest level of protection for the environment, product, and user.  
+
+When working with minimal risk to laboratory personnel, you can buy Biosafety Level 1 cabinets as working with these types of agent experiments are performed in open laboratory cabinets without the use of special containment equipment. 
+
+The spokesperson at the Kewaunee website says, “We at Kewaunee are laser-focused on our customer need and wants. We serve customers of all sizes and across all industry segments.” 
+
+Among the many happy clients, Mylan Big says, “We are pleased with Kewaunee's commitment to project schedule and quality of workmanship. We commend the professionalism and cooperation at every level during the project.” 
+
+About Kewaunee: 
+
+Kewaunee combines manufacturing and infrastructure expertise with industry 4.0 technologies to deliver next-generation laboratories to their clients. From its humble beginnings in 1906, the company has grown to be a global leader in the design and manufacture of laboratory furniture. Today, they take pride in being a de facto choice for complete turnkey laboratory solutions. Over 5,000 customers trust them for their technological innovation to build labs of the future.
